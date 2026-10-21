@@ -65,13 +65,13 @@ Please file a bug if you notice a violation of semantic versioning.
   - configuration (1)
   - dependencies (16)
 
-- [kc] kettle-jem/template: updated 44 project files:
-  - code and tests (3)
+- [kc] kettle-jem/template: updated 55 project files:
+  - code and tests (6)
   - configuration (1)
-  - dependencies (4)
-  - documentation (1)
-  - other (4)
-  - workflows (31)
+  - dependencies (8)
+  - documentation (2)
+  - other (5)
+  - workflows (33)
 
 ### Deprecated
 

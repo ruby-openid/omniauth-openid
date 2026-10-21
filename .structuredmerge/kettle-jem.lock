@@ -26,7 +26,9 @@ template_state:
     - gemfiles/modular/x_std_libs/r4/libs.gemfile
     - omniauth-openid.gemspec
     kettle-jem/template:
+    - ".git-hooks/prepare-commit-msg"
     - ".github/workflows/coverage.yml"
+    - ".github/workflows/current-runtime-heads.yml"
     - ".github/workflows/current.yml"
     - ".github/workflows/dep-heads.yml"
     - ".github/workflows/heads.yml"
@@ -34,6 +36,7 @@ template_state:
     - ".github/workflows/jruby-9.2.yml"
     - ".github/workflows/jruby-9.3.yml"
     - ".github/workflows/jruby-9.4.yml"
+    - ".github/workflows/jruby-ancient.yml"
     - ".github/workflows/jruby.yml"
     - ".github/workflows/license-eye.yml"
     - ".github/workflows/locked_deps.yml"
@@ -61,15 +64,23 @@ template_state:
     - ".rubocop.yml"
     - ".simplecov"
     - AGENTS.md
+    - Appraisal.root.gemfile
+    - Appraisals
+    - CONTRIBUTING.md
     - Gemfile
     - LICENSE.txt
     - README.md
     - Rakefile
+    - bin/turbo_tests2
+    - gemfiles/modular/coverage_local.gemfile
     - gemfiles/modular/style_local.gemfile
     - gemfiles/modular/templating.gemfile
+    - gemfiles/modular/templating_local.gemfile
     - lib/omniauth-openid.rb
     - lib/omniauth/openid/version.rb
     - omniauth-openid.gemspec
+    - spec/omniauth/openid/version_spec.rb
+    - spec/spec_helper.rb
   checksums:
     ".aiignore.example": 48a5dfdd93afd1a15fdce39cc28ca9920263f00018b0968ab031fa744521e5ce
     ".config/mise/env.sh": aeea5a2ab489ba6e5467ae8de6e386ec8c8fe4ff31a044e69d0cd6a092dd6654
