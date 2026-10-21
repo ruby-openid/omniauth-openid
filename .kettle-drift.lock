@@ -1,17 +1,35 @@
 {
+  "- ruby: \"ruby\"\nappraisal: \"current\"": [
+    {
+      "file": ".github/workflows/current.yml",
+      "lines": [
+        41,
+        47
+      ]
+    }
+  ],
+  "config: .licenserc.yaml\nmode: \"check\"": [
+    {
+      "file": ".github/workflows/license-eye.yml",
+      "lines": [
+        49,
+        62
+      ]
+    }
+  ],
   "eval_gemfile \"modular/x_std_libs/r2/libs.gemfile\"\nremove_gem \"appraisal\" # only present because it must be in the gemfile because we target a git branch": [
     {
       "file": "Appraisals",
       "lines": [
-        114,
-        120,
-        126,
-        132,
-        138,
-        144,
-        150,
-        156,
-        162
+        118,
+        124,
+        130,
+        136,
+        142,
+        148,
+        154,
+        160,
+        166
       ]
     }
   ],
@@ -19,11 +37,20 @@
     {
       "file": "Appraisals",
       "lines": [
-        168,
-        174,
-        182,
-        192,
-        200
+        172,
+        178,
+        186,
+        196,
+        204
+      ]
+    }
+  ],
+  "exec_cmd: \"kettle-test\"\nrubygems: latest": [
+    {
+      "file": ".github/workflows/current.yml",
+      "lines": [
+        44,
+        50
       ]
     }
   ]
