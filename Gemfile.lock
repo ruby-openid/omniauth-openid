@@ -265,7 +265,8 @@ GEM
     mutex_m (0.3.0)
     nokogiri (1.19.4-x86_64-linux-gnu)
       racc (~> 1.4)
-    nomono (1.1.5)
+    nomono (1.1.14)
+      version_gem (~> 1.1, >= 1.1.15)
     omniauth (2.1.4)
       hashie (>= 3.4.6)
       logger
@@ -607,7 +608,7 @@ DEPENDENCIES
   kramdown (~> 2.5, >= 2.5.2)
   kramdown-parser-gfm (~> 1.1)
   mutex_m (~> 0.2)
-  nomono (~> 1.1, >= 1.1.5)
+  nomono (~> 1.1, >= 1.1.14)
   omniauth-openid!
   rack-session (>= 1)
   rack-test (~> 2.2)
@@ -641,4 +642,4 @@ DEPENDENCIES
   yard-yaml (~> 0.2, >= 0.2.5)
 
 BUNDLED WITH
-  4.0.21
+  4.0.23
