@@ -21,15 +21,15 @@
     {
       "file": "Appraisals",
       "lines": [
-        118,
-        124,
-        130,
-        136,
-        142,
-        148,
-        154,
-        160,
-        166
+        129,
+        135,
+        141,
+        147,
+        153,
+        159,
+        165,
+        171,
+        177
       ]
     }
   ],
@@ -37,11 +37,11 @@
     {
       "file": "Appraisals",
       "lines": [
-        172,
-        178,
-        186,
-        196,
-        204
+        183,
+        189,
+        197,
+        207,
+        215
       ]
     }
   ],
@@ -51,6 +51,24 @@
       "lines": [
         44,
         50
+      ]
+    }
+  ],
+  "out != \"\" { print > out }\n' \"$bundle\"": [
+    {
+      "file": ".github/workflows/current.yml",
+      "lines": [
+        95,
+        124
+      ]
+    }
+  ],
+  "subject=\"$(openssl x509 -in \"$file\" -noout -subject 2>/dev/null || true)\"\nif [ -n \"$subject\" ] && matches \"$subject\"; then": [
+    {
+      "file": ".github/workflows/current.yml",
+      "lines": [
+        103,
+        127
       ]
     }
   ]

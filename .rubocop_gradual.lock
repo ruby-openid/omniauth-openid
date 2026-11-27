@@ -1,7 +1,4 @@
 {
-  "gemfiles/modular/style_local.gemfile:4280938491": [
-    [71, 23, 20, "Style/SafeNavigation: Use safe navigation (`&.`) instead of checking if an object exists before calling the method.", 1851388465]
-  ],
   "spec/omniauth/openid/version_spec.rb:3570847397": [
     [13, 58, 25, "RSpec/DescribedClass: Use `described_class` instead of `OmniAuth::OpenID::Version`.", 3486261707]
   ],
