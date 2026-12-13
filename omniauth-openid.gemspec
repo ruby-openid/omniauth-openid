@@ -119,7 +119,7 @@ Gem::Specification.new do |spec|
   # Utilities
   spec.add_dependency("omniauth", ">= 1.1")
   spec.add_dependency("rack-openid", "~> 1.4")
-  spec.add_dependency("ruby-openid", "~> 2.1", ">= 2.1.8")
+  spec.add_dependency("ruby-openid", ">= 2.1.8", "< 4")
   spec.add_dependency("version_gem", "~> 1.1", ">= 1.1.17")              # ruby >= 2.2.0
 
   # NOTE: It is preferable to list development dependencies in the gemspec due to increased
