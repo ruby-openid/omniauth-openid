@@ -54,6 +54,7 @@ template_state:
     - Appraisals
     - CODE_OF_CONDUCT.md
     - CONTRIBUTING.md
+    - FUNDING.md
     - Gemfile
     - LICENSE.md
     - README.md
