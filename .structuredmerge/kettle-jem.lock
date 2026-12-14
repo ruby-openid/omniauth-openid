@@ -11,6 +11,7 @@ template_state:
     - ".git-hooks/commit-msg"
     - ".git-hooks/commit-subjects-goalie.txt"
     - ".git-hooks/prepare-commit-msg"
+    - ".github/COPILOT_INSTRUCTIONS.md"
     - ".github/FUNDING.yml"
     - ".github/copilot_instructions.md"
     - ".github/workflows/auto-assign.yml"
@@ -26,6 +27,7 @@ template_state:
     - ".github/workflows/license-eye.yml"
     - ".github/workflows/locked_deps.yml"
     - ".github/workflows/opencollective.yml"
+    - ".github/workflows/platforms.yml"
     - ".github/workflows/ruby-2.4.yml"
     - ".github/workflows/ruby-2.5.yml"
     - ".github/workflows/ruby-2.6.yml"
@@ -46,13 +48,18 @@ template_state:
     - ".rubocop_gradual.lock"
     - ".simplecov"
     - ".structuredmerge/kettle-jem.yml"
+    - ".yardopts"
     - AGENTS.md
     - Appraisal.root.gemfile
     - Appraisals
+    - CODE_OF_CONDUCT.md
     - CONTRIBUTING.md
     - Gemfile
+    - LICENSE.md
     - README.md
+    - RUBOCOP.md
     - Rakefile
+    - SECURITY.md
     - bin/kettle-rebase
     - bin/turbo_tests2
     - gemfiles/current.gemfile
